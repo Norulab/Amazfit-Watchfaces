@@ -1,3 +1,11 @@
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
+
+This is Norulab's contribution fork of [BlythMeister's Amazfit Watchfaces](https://github.com/BlythMeister/Amazfit-Watchfaces). Our [Rivage · Crique Azur project for GTR 3 Pro is proposed upstream](https://github.com/BlythMeister/Amazfit-Watchfaces/pull/8). The [Norulab download and installation guide](https://norulab.com/en/watch-faces/#rivage-amazfit-gtr3pro) provides the free compiled preview. The gallery contribution remains under review; physical watch testing is pending.
+
+[Explore Norulab’s Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+
+---
+
 # Amazfit Watchfaces
 
 A collection of custom watchfaces for Amazfit devices. Each design is stored as a JSON configuration alongside its preview images and supporting assets.
